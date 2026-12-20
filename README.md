@@ -10,6 +10,7 @@
 * [Giphy Capture](https://giphy.com/apps/giphycapture): Create mp4s and gifs of screen recordings.
 * [Hazel](https://www.noodlesoft.com/): Automated cleanup utility. Can watch folders for new files and run scripts when events occur.
 * [Numi](https://numi.app/): Calculator app that processes natural language. 
+* [ReMynd](https://remyndai.com): macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 * [ScreenFloat](https://itunes.apple.com/us/app/screenfloat-more-useful-screenshots/id414528154?mt=12): Take screenshots that float above other windows to keep information visible.
 
 ## File Utilities
