@@ -9,6 +9,7 @@
 * [Fantastical](https://flexibits.com/fantastical): Full-featured calendar app with a quick-look icon that lives in the taskbar.
 * [Giphy Capture](https://giphy.com/apps/giphycapture): Create mp4s and gifs of screen recordings.
 * [Hazel](https://www.noodlesoft.com/): Automated cleanup utility. Can watch folders for new files and run scripts when events occur.
+* [MacAwake](https://macawake.cc/): Keeps the Mac awake while local coding agents like Claude Code keep running, even with the lid closed. 
 * [Numi](https://numi.app/): Calculator app that processes natural language. 
 * [ScreenFloat](https://itunes.apple.com/us/app/screenfloat-more-useful-screenshots/id414528154?mt=12): Take screenshots that float above other windows to keep information visible.
 
